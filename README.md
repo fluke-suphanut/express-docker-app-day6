@@ -1,5 +1,7 @@
 # express-docker-app-day6
 
+![Banner: a crane lifts a mustard shipping container, with an alert bell on its cab](docs/banner.png)
+
 A TypeScript Express API in a multi-stage Docker image, with a Jenkins pipeline that sends n8n notifications.
 
 Portfolio: https://suphanut.pages.dev
