@@ -156,6 +156,6 @@ This README is the only documentation in the repository.
 
 ## License & Ownership
 
-No licence file; all rights reserved by the author.
+No licence file; all rights reserved by the author. `package.json` sets `"license": "UNLICENSED"` and `"private": true` to match.
 
 Maintained by fluke-suphanut.
