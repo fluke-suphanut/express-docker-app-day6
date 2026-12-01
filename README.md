@@ -99,7 +99,6 @@ curl http://localhost:3000/api/hello
 | `package.json` | Scripts: `build`, `start`, `start:ts`, `test`. |
 | `tsconfig.json`, `jest.config.js` | TypeScript and Jest settings. |
 | `.dockerignore`, `.gitignore` | Files left out of the Docker build context and of Git. |
-| `docs/banner.png` | Banner image (not shown in this README). |
 
 ## Testing & Evaluation
 
